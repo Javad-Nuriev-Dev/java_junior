@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c9c51ae3-96cf-446a-a392-af577f4a7bc4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/AgeComparator.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/AgeComparator/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/Booleans.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../onlineStudent/Homework/Syntax of the language part 1/Booleans/src/Main.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3F5c0KUfxi2SKGmZ8X6t9EWooPz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "onlineStudent",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/KeepNYR/java_junior/Offline student/Example2.java/out/production/Example2.java"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c9c51ae3-96cf-446a-a392-af577f4a7bc4" name="Changes" comment="" />
+      <created>1781368146989</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781368146989</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
